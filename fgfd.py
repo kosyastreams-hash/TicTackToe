@@ -3,8 +3,9 @@ matrix = [["-"]*3 for i in range(3)]
 for row in matrix:
   print(' '.join(map(str, row)))
 def tern_x () :
-    n= int(input("выберите строку:"))
-    k = int(input("Выберите ряд:"))
+    print("Ход для X")
+    n= int(input("выберите строку для X:"))
+    k = int(input("Выберите столбец для X:"))
     if matrix[n-1][k-1] == "-" :
         matrix[n-1][k-1]= "x"
         for row in matrix:
@@ -13,8 +14,9 @@ def tern_x () :
         print("Так ходить нельзя!")
         tern_x()
 def tern_o():
-    n= int(input("выберите строку:"))
-    k = int(input("Выберите ряд:"))
+    print("Ход для 0")
+    n= int(input("выберите строку для 0 :"))
+    k = int(input("Выберите столбец для 0 :"))
     if matrix[n-1][k-1] == "-" :
         matrix[n-1][k-1]= "0"
         for row in matrix:
